@@ -1,1 +1,11 @@
-Welcome to the FPGA-HDC wiki!
+https://github.com/AikawaMafuyu/HamHD
+https://gist.github.com/paulmillr/2657075
+https://github.com/HyperdimensionalComputing/collection
+https://github.com/eardbi/hd-vhdl-library
+https://github.com/abbas-rahimi/HDC-Language-Recognition/blob/master/Verilog/RTL/tb.sv
+https://github.com/IBM/AccDNN
+https://verilogguide.readthedocs.io/en/latest/verilog/testbench.html
+https://stackoverflow.com/questions/16630319/how-to-read-a-text-file-line-by-line-in-verilog
+https://technobyte.org/testbench-in-verilog/
+https://stackoverflow.com/questions/2395132/whats-the-difference-between-stop-and-finish-in-verilog
+https://stackoverflow.com/questions/20325638/iterative-read-data-from-more-than-one-files-in-verilog
